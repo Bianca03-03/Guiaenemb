@@ -1,0 +1,56 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Sigmar&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    padding: 8px;
+    margin: 15px;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    font-family: "sigmar", serif;}
+
+section{
+width: 100%;
+height: auto;
+}
+
+.alinhar{
+    text-align: center;
+    align-items: center;
+}
+
+.borda1{
+    border: 1px solid black;        /*deixa a borda na cor preto*/
+    box-shadow: 0 0 20px black      /*faz a sombra*/
+}
+
+.aredondar{
+    border-radius: 100px;
+}
+
+.conteiner{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;}
+
+body{
+     z-index: 10000;  /*evita deixar uma section em cima do outro*/
+     }
+
+.flexivel{
+      display: flex;                  /*Organiza conteiners de forma flexivel*/
+      flex-direction: row;            /*Organiza horizontalmente*/
+      justify-content: space-between; /*Ajusta o espaço de elementos de forma uniforme*/
+}
+
+article{
+    width:45%;
+    height: auto;
+    text-align: center;  
+}
+
+.alinhahorizontal{
+    flex-direction: row;            /*Organiza horizontalmente*/
+
+}
